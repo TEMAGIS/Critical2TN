@@ -3698,7 +3698,7 @@ function decoratePhotoEditing(a) {
   });
   const add = document.createElement('div');
   add.className = 'photo-add';
-  add.innerHTML = `<label class="photo-btn">＋ Add photo<input type="file" accept="image/*" capture="environment" hidden></label><span class="photo-msg" role="status"></span>`;
+  add.innerHTML = `<label class="photo-btn">＋ Add photo/attachment<input type="file" accept="image/*" capture="environment" hidden></label><span class="photo-msg" role="status"></span>`;
   sec.appendChild(add);
   const input = add.querySelector('input'), pm = add.querySelector('.photo-msg');
   input.addEventListener('change', async () => {
