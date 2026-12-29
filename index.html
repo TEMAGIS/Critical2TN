@@ -2390,7 +2390,7 @@ const REF_LAYERS = [
   { key:'subs',  bundle:'infra', label:'Electric substations', color:'#e65100', minZoom:9,
     url:'https://services1.arcgis.com/CD5mKowwN6nIaqd8/arcgis/rest/services/Infrastructure_HVRA_Source_Data_Substations/FeatureServer/0',
     name:'NAME', countyField:'COUNTY', fields:[['City','CITY'],['County','COUNTY'],['Max voltage (kV)','MAX_VOLT','num'],['Lines','LINES','num']] },
-  { key:'rmile',  bundle:'infra', label:'River Miles', color:'#5c60d1', minZoom:9,
+  { key:'rmile',  bundle:'infra', label:'River Miles', color:'#5c60d1', symbol:'dot', minZoom:9,
     url:'https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/TN_River_Miles/FeatureServer/0',
     fields:[['Mile Num','mile_no'],['River Name','river_name']] },	
   { key:'xmsn',  bundle:'infra', label:'Transmission lines', color:'#ef6c00', geom:'line', minZoom:9, max:800,
